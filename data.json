@@ -1,8 +1,1220 @@
 {
-  "updated_at": "2026-12-16T09:45:28.392172Z",
+  "updated_at": "2026-12-17T02:11:31.447140Z",
   "count": 3000,
-  "new_today": 380,
+  "new_today": 55,
   "releases": [
+    {
+      "id": "discogs-39448433",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "幸福",
+      "artist": "Eason Chan",
+      "label": "East Asia Music",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [
+        "Cantopop"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Hong Kong",
+      "catno": "4897013012375",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39448433-Eason-Chan-%E5%B9%B8%E7%A6%8F",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39448718",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Unbreak",
+      "artist": "Natascha Roth",
+      "label": "Crowdfunding",
+      "genres": [
+        "Jazz"
+      ],
+      "styles": [
+        "Contemporary Jazz"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Germany",
+      "catno": "none",
+      "cover": "https://i.discogs.com/rCezZup76Vmj_i3MlzSdGdovXVO2a5LgkWkcSZ9mdGE/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDQ4/NzE4LTE3OTc0MjY4/NDgtNjkxNy5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39448718-Natascha-Roth-Unbreak",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39452900",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "UNA CASA CON JARDÍN",
+      "artist": "Enol",
+      "label": "Warner Records",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Spain",
+      "catno": "1200214529277",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39452900-Enol-UNA-CASA-CON-JARD%C3%8DN",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39448904",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Rastafari Is The Way",
+      "artist": "Dixie Peach, Errol Bellot",
+      "label": "Jah Tubbys",
+      "genres": [
+        "Reggae"
+      ],
+      "styles": [
+        "Dub"
+      ],
+      "year": "2026",
+      "format": "Vinyl, 10\", Limited Edition",
+      "country": "UK & Ireland",
+      "catno": "JT10060",
+      "cover": "https://i.discogs.com/j5bD44AzMQNUfCuqZv7GPcKrE50isHYf9DvSJiW7DCQ/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDQ4/OTA0LTE3OTc0Mjc4/NTEtMjI4NS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39448904-Dixie-Peach-Errol-Bellot-Rastafari-Is-The-Way",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39449681",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Queen Of Sheba",
+      "artist": "Val Tribulation, Souimanga",
+      "label": "Ishaï Music",
+      "genres": [
+        "Reggae"
+      ],
+      "styles": [
+        "Dub",
+        "Reggae"
+      ],
+      "year": "2026",
+      "format": "Vinyl, 7\"",
+      "country": "France",
+      "catno": "IM7004",
+      "cover": "https://i.discogs.com/kxnzxZ7RFV87SuubEAvmxOsMecNJVYmBiC-YlHPwP18/rs:fit/g:sm/q:90/h:458/w:458/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDQ5/NjgxLTE3OTc0MzMx/MjYtNTc1My5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39449681-Val-Tribulation-Souimanga-Queen-Of-Sheba",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39449225",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Pafinitour",
+      "artist": "Jean-Louis Aubert",
+      "label": "Parlophone",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "France",
+      "catno": "1200220082513",
+      "cover": "https://i.discogs.com/6UOx0yhLO_oFHNWo_RuPrYZk711EpqB92ektsI9mcf4/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDQ5/MjI1LTE3OTc0Mjk5/NzUtOTcwMi5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39449225-Jean-Louis-Aubert-Pafinitour",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39452855",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "No Te Enamores",
+      "artist": "Xavibo",
+      "label": "Taste The Floor Records",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Spain",
+      "catno": "none",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39452855-Xavibo-No-Te-Enamores",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38402703",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "New Time",
+      "artist": "Mr. Thruout",
+      "label": "Sound Exhibitions Records",
+      "genres": [
+        "Funk / Soul"
+      ],
+      "styles": [
+        "Funk"
+      ],
+      "year": "2026",
+      "format": "Vinyl, 7\"",
+      "country": "Italy",
+      "catno": "SE55VL",
+      "cover": "https://i.discogs.com/pYgPnTHT2fybWBr5Upacjkid86iRABHcIHeiVdGn9Pw/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDAy/NzAzLTE3ODkxNDU1/NDYtNTM0MS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38402703-Mr-Thruout-New-Time",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38556576",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Mirador",
+      "artist": "Jean-Michel Blais",
+      "label": "Arts & Crafts",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [
+        "Piano",
+        "Neo-Classical"
+      ],
+      "year": "2026",
+      "format": "Vinyl, 12\", 33 ⅓ RPM, Album",
+      "country": "Canada",
+      "catno": "AC247LP",
+      "cover": "https://i.discogs.com/RsX70lGJa6iYFbQduVl4jaV62ZNWocHJt3aHjMIKe10/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTU2/NTc2LTE3OTA1OTc1/MzMtNzgxMC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38556576-Jean-Michel-Blais-Mirador",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38357799",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Live From Toronto (Canadian Exclusive)",
+      "artist": "Holly Humberstone",
+      "label": "Universal Music Canada Inc.",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, 7\"",
+      "country": "Canada",
+      "catno": "5797145",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38357799-Holly-Humberstone-Live-From-Toronto-Canadian-Exclusive",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39154068",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Live At The Wiener Konzerthaus, 1971",
+      "artist": "Miles Davis Group*",
+      "label": "Edition Ö1",
+      "genres": [
+        "Jazz"
+      ],
+      "styles": [
+        "Afrobeat",
+        "Fusion",
+        "Jazz-Funk"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Austria",
+      "catno": "ORF-LP 3280",
+      "cover": "https://i.discogs.com/Ygkpxa1yRIQAXpJeCsHZAMjahQy6-URhIGawtBgDz7E/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTU0/MDY4LTE3OTU2ODU2/MTMtMjU4MS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39154068-Miles-Davis-Group-Live-At-The-Wiener-Konzerthaus-1971",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39155793",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Live And Rare From The Vaults",
+      "artist": "The Selecter",
+      "label": "Secret Records Limited",
+      "genres": [
+        "Reggae"
+      ],
+      "styles": [
+        "Ska",
+        "Roots Reggae",
+        "Dub"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "UK",
+      "catno": "SECLP998",
+      "cover": "https://i.discogs.com/O_XQpBWPZ1vmXbrf3X7WCbKyNWP_dzGOsL76TlaV3Ow/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTU1/NzkzLTE3OTU2OTk0/NTMtOTcxOS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39155793-The-Selecter-Live-And-Rare-From-The-Vaults",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37625937",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Liminal",
+      "artist": "Poppy Ackroyd",
+      "label": "One Little Independent",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [
+        "Contemporary",
+        "Modern",
+        "Classical"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP, Album, Stereo",
+      "country": "UK",
+      "catno": "TPLP1943",
+      "cover": "https://i.discogs.com/k7yw6luXrb7bg0xS0mHg72fexy9zngl8jWQclcoDPKE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjI1/OTM3LTE3ODE0NDIz/NjMtOTAzMi5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37625937-Poppy-Ackroyd-Liminal",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38871786",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Life Is A Dream",
+      "artist": "Anthony Hopkins, Gustavo Dudamel, Philharmonia Orchestra",
+      "label": "Decca",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [
+        "Modern",
+        "Suite",
+        "Orchestra",
+        "Choral",
+        "Piano",
+        "String Instrument"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP, Album, Stereo",
+      "country": "Europe",
+      "catno": "4872383",
+      "cover": "https://i.discogs.com/MQr0OwAAPFThqIAw4mazTt42wQUpyNu5etGLZGSz_B8/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODcx/Nzg2LTE3OTMzNjQy/MTctMjQ1MC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38871786-Anthony-Hopkins-Gustavo-Dudamel-Philharmonia-Orchestra-Life-Is-A-Dream",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37412403",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Le tact (Sound piece for Fondation Henri Cartier-Bresson)",
+      "artist": "Joseph Schiano di Lombo",
+      "label": "Circus Company",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP, Album, Stereo",
+      "country": "France",
+      "catno": "CC136",
+      "cover": "https://i.discogs.com/a7SHp33spQRCycryV4o-W5G8rCmOVRMtXFISTLR12Po/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDEy/NDAzLTE3Nzk3Mjcz/MTAtNjExOC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37412403-Joseph-Schiano-di-Lombo-Le-tact-Sound-piece-for-Fondation-Henri-Cartier-Bresson",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-36769537",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Le Studio Sessions",
+      "artist": "Magique",
+      "label": "Super Disco Edits",
+      "genres": [
+        "Funk / Soul"
+      ],
+      "styles": [
+        "Disco"
+      ],
+      "year": "2026",
+      "format": "Vinyl, 12\"",
+      "country": "UK",
+      "catno": "SDE79",
+      "cover": "https://i.discogs.com/kMM3Q5EZW6Xr_HYK4P39jGw77SfUNVG7g2WiE3i7y-U/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzY5/NTM3LTE3NzM1OTM4/OTAtNDM4NC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/36769537-Magique-Le-Studio-Sessions",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39057539",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Last Christmas / Last Christmas (Dub Vocal)",
+      "artist": "Tristan Palmer",
+      "label": "Pony Canyon",
+      "genres": [
+        "Reggae"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, 7\"",
+      "country": "Japan",
+      "catno": "JS7S519",
+      "cover": "https://i.discogs.com/OtsrXM06Gm0wT6hN1hX_WNKYcRDCovviVFbnzv0e__A/rs:fit/g:sm/q:90/h:648/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDU3/NTM5LTE3OTQ5MDMw/NjYtNTYxMy5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39057539-Tristan-Palmer-Last-Christmas-Last-Christmas-Dub-Vocal",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37484361",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Kluft",
+      "artist": "Martin Kohlstedt",
+      "label": "Kick The Flame",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [
+        "Neo-Classical"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP, Stereo",
+      "country": "Germany",
+      "catno": "none",
+      "cover": "https://i.discogs.com/Xd0Y7mN_Posg_yF-va9Hqf8jUwht-L9L992Ek8xy4aA/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDg0/MzYxLTE3ODAxNDI0/NTQtNTg3NS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37484361-Martin-Kohlstedt-Kluft",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38878899",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Kilofese",
+      "artist": "Adebowale And The Pioneers",
+      "label": "All-Town Sound",
+      "genres": [
+        "Funk / Soul"
+      ],
+      "styles": [
+        "Afrobeat"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "US",
+      "catno": "ATS-LP03",
+      "cover": "https://i.discogs.com/sL663xxOJJw39e3U1iAQDBCeAQgBd8Dbz4Heaj_muHY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODc4/ODk5LTE3OTMzMjc2/NzQtNjAwOS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38878899-Adebowale-And-The-Pioneers-Kilofese",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38751315",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Kill The King",
+      "artist": "T.I.",
+      "label": "Grand Hustle",
+      "genres": [
+        "Hip Hop"
+      ],
+      "styles": [
+        "Trap",
+        "Thug Rap"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "US",
+      "catno": "ERE1359",
+      "cover": "https://i.discogs.com/51FAZ-tx8RIBfNUFl-tMKIZo-3-j4gsWCcEvv21mVbY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzUx/MzE1LTE3OTI1NDIy/MzUtMjU2My5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38751315-TI-Kill-The-King",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37367352",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Join The Jet Set",
+      "artist": "Big Boss Man",
+      "label": "Spinout Nuggets",
+      "genres": [
+        "Funk / Soul"
+      ],
+      "styles": [
+        "Funk"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "UK",
+      "catno": "SN173",
+      "cover": "https://i.discogs.com/USTvY4hajguRhc70-wef-cE6lAlWl1-_spucIRYOuv0/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzY3/MzUyLTE3NzkwMzY4/MjMtNjQ4Mi5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37367352-Big-Boss-Man-Join-The-Jet-Set",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37084182",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "John Surman At The BBC 1967-68",
+      "artist": "John Surman",
+      "label": "Rhythm & Blues Records",
+      "genres": [
+        "Jazz"
+      ],
+      "styles": [
+        "Soul-Jazz"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Unknown",
+      "catno": "R&B185",
+      "cover": "https://i.discogs.com/1qSqBoGsEX037xK2nh_EI3mt6y4LIs-KvF75s6v56pE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDg0/MTgyLTE3NzYzNTgx/MzQtODc2Ni5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37084182-John-Surman-John-Surman-At-The-BBC-1967-68",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38185338",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Johann Fritz Tannhäuser (Die Wiedergefundenen Meisterwerke)",
+      "artist": "S.A.D.O.",
+      "label": "Banksville Records",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [
+        "Experimental"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP, Album",
+      "country": "Italy",
+      "catno": "BR04571",
+      "cover": "https://i.discogs.com/FcLK00EUhdLt8C-HGCxbXZbDor0FOvTnBwEXGhv9nO0/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTg1/MzM4LTE3ODcwNzUy/MTItMzk1MC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38185338-SADO-Johann-Fritz-Tannh%C3%A4user-Die-Wiedergefundenen-Meisterwerke",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39057140",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "J. S. Bach* - Goldberg Variations",
+      "artist": "András Schiff",
+      "label": "ECM New Series",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [
+        "Baroque",
+        "Theme With Variations",
+        "Piano",
+        "Solo"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP, Album, Reissue",
+      "country": "Worldwide",
+      "catno": "ECM New Series 1825",
+      "cover": "https://i.discogs.com/FTkxwz2WeK7C1rB41jg0g5Xf_K5R1MY-H6McDkmUC8Q/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDU3/MTQwLTE3OTQ4OTQz/MDctOTQxNC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39057140-Andr%C3%A1s-Schiff-J-S-Bach-Goldberg-Variations",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37462347",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "It's Us Vol. 2",
+      "artist": "Concrete Boys",
+      "label": "Concrete Boys",
+      "genres": [
+        "Hip Hop"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "US",
+      "catno": "none",
+      "cover": "https://i.discogs.com/toce6S5Pc-esXEswqQZs8uXLY5aWZIO8cAPsGTJLOgk/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDYy/MzQ3LTE3Nzk5MjUz/MzAtMzk0OC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37462347-Concrete-Boys-Its-Us-Vol-2",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38887641",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "In Time and Spirit",
+      "artist": "ONMO",
+      "label": "Clonmell Jazz Social",
+      "genres": [
+        "Jazz"
+      ],
+      "styles": [
+        "Contemporary Jazz"
+      ],
+      "year": "2026",
+      "format": "Vinyl, 12\"",
+      "country": "UK",
+      "catno": "CJS012LP",
+      "cover": "https://i.discogs.com/jcwnJr8_WrkebsxBVfoBrtvIt3-A3nbMha0i2kSlWTo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODg3/NjQxLTE3OTMzOTM2/ODUtNjg2MC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38887641-ONMO-In-Time-and-Spirit-",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "gimbab-33843",
+      "source": "gimbab",
+      "region": "korea",
+      "title": "Hoodoo Man (Vinyl) *2026 FW Sale",
+      "artist": "Birth Control",
+      "label": "",
+      "genres": [],
+      "styles": [],
+      "year": "",
+      "format": "Vinyl",
+      "country": "KR",
+      "catno": "",
+      "cover": "https://cafe24img.poxo.com/gimbabrecords/web/product/big/202612/dc455462a307035f7dcedd0b8d75d2b7.jpg",
+      "price": "",
+      "buy_name": "김밥레코즈",
+      "buy_url": "https://gimbabrecords.com/product/detail.html?product_no=33843&cate_no=25",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-36979083",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Here We Go (Dj Koco Remix) & Instrumental Version",
+      "artist": "Southpaw Chop feat. Large Pro*",
+      "label": "Southpaw Chop Music Production",
+      "genres": [
+        "Hip Hop"
+      ],
+      "styles": [
+        "Conscious"
+      ],
+      "year": "2026",
+      "format": "Vinyl, 7\"",
+      "country": "Japan",
+      "catno": "SPCWWX-0023",
+      "cover": "https://i.discogs.com/a-pZU8Pw3P6cegWZORO6nIz0X05mQ3co8wc4VbhB02Q/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTc5/MDgzLTE3NzUzNzkw/ODktNDA3My5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/36979083-Southpaw-Chop-feat-Large-Pro-Here-We-Go-Dj-Koco-Remix-Instrumental-Version",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39168291",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Here Comes The Church",
+      "artist": "Tauren Wells",
+      "label": "Sparrow",
+      "genres": [
+        "Funk / Soul"
+      ],
+      "styles": [
+        "Gospel"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "US",
+      "catno": "881061116899",
+      "cover": "https://i.discogs.com/GtXBgNfqi9g_NmsW_z-P5-K1Y7IjSxRPxG0UT8dC8R8/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY4/MjkxLTE3OTU4MTA5/OTMtNjMxOS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39168291-Tauren-Wells-Here-Comes-The-Church",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39050381",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Heads & Tales",
+      "artist": "Blanko (2)",
+      "label": "Not On Label",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Netherlands",
+      "catno": "Blanko 2026",
+      "cover": "https://i.discogs.com/_dMFWg86Y7jjCTEnjGeKEMF52-1yl_bWQ8_IprazEmg/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDUw/MzgxLTE3OTQ4MzA3/NjQtODU4My5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39050381-Blanko-Heads-Tales",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38996138",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Happiness Manager",
+      "artist": "Ismatricule",
+      "label": "Not On Label (Ismatricule Self-released)",
+      "genres": [
+        "Funk / Soul"
+      ],
+      "styles": [
+        "Funk",
+        "Disco"
+      ],
+      "year": "2026",
+      "format": "Vinyl, 12\", EP",
+      "country": "France",
+      "catno": "ISMA002",
+      "cover": "https://i.discogs.com/_Nh1wc0ReBBCk7QuwGmVrYtBu6-OSG31LiDfoOrJHyQ/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTk2/MTM4LTE3OTcxMDE5/NDgtNjU0MC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38996138-Ismatricule-Happiness-Manager-",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37135707",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Funk Und Fernsehen",
+      "artist": "Fellowsoph, Edi Flaneur",
+      "label": "Honigdachs",
+      "genres": [
+        "Hip Hop"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Unknown",
+      "catno": "HD059",
+      "cover": "https://i.discogs.com/XeN-QwGNR0mZo35MkhJjXT7CfpjFBqJYBmRyjgvgpgA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTM1/NzA3LTE3NzY3ODkx/NzItNDgyOC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37135707-Fellowsoph-Edi-Flaneur-Funk-Und-Fernsehen",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39104937",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Flow Assassin Vol. 1",
+      "artist": "D-Styles",
+      "label": "Funk Shit Up Records",
+      "genres": [
+        "Hip Hop"
+      ],
+      "styles": [
+        "Cut-up/DJ",
+        "DJ Battle Tool",
+        "Turntablism"
+      ],
+      "year": "2026",
+      "format": "Vinyl, 12\"",
+      "country": "US",
+      "catno": "none",
+      "cover": "https://i.discogs.com/_YYK3frvsAGVOvY0izumhasJvbwhmtap5gu65ExZAWA/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTA0/OTM3LTE3OTUyNjQ1/MjEtODY0My5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39104937-D-Styles-Flow-Assassin-Vol-1",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37633758",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Fine Art",
+      "artist": "Kneecap (2)",
+      "label": "Heavenly",
+      "genres": [
+        "Hip Hop"
+      ],
+      "styles": [
+        "Conscious"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "UK & Europe",
+      "catno": "HVNLP225",
+      "cover": "https://i.discogs.com/MNpWV4sZvtKu0UU57T5ezSNl6CPhIiYmoG0Rii1BsyE/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjMz/NzU4LTE3ODE1MjQ2/MDctMjQyMC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37633758-Kneecap-Fine-Art",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38861943",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "FOSTER",
+      "artist": "Michael Foster (24)",
+      "label": "Universal Music",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [
+        "Indie Pop"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Spain",
+      "catno": "none",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38861943-Michael-Foster-FOSTER",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38983478",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "En de Stilstaande Tijd Voor (elektro-)akoestisch Ensemble",
+      "artist": "Sietse van Erve",
+      "label": "Moving Furniture Records",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [
+        "Minimalism",
+        "Microtonal",
+        "Contemporary",
+        "Drone",
+        "Electroacoustic"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP, Limited Edition",
+      "country": "Netherlands",
+      "catno": "MFRC015",
+      "cover": "https://i.discogs.com/OD6bfZSwqLbIA7Ws5787ocB9_YvOj-Sb0Ifegy4-kKo/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTgz/NDc4LTE3OTQyNDQ2/MDEtODM0Ni5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38983478-Sietse-van-Erve-En-de-Stilstaande-Tijd-Voor-elektro-akoestisch-Ensemble",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39166122",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Emperor In Exile",
+      "artist": "Babba Maas",
+      "label": "Irieka Records",
+      "genres": [
+        "Reggae"
+      ],
+      "styles": [
+        "Roots Reggae",
+        "Dub"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "UK",
+      "catno": "IR 001",
+      "cover": "https://i.discogs.com/i-Kv8F40yeQWus2CZj7OlHrizoH4flny1B8_0uBI4nM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY2/MTIyLTE3OTU3OTc0/NDQtMjI1MS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39166122-Babba-Maas-Emperor-In-Exile",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39166851",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Dream For Me",
+      "artist": "ANGLES (12)",
+      "label": "Loudbuddy Sound",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [
+        "Alt-Pop",
+        "Indie Pop"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "US",
+      "catno": "none",
+      "cover": "https://i.discogs.com/1Ba_QmOeXgFRnHWqI3psn_arGpp4h7fJ0oDnTlblp3k/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY2/ODUxLTE3OTU4MDA4/ODEtNTI5MC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39166851-ANGLES-Dream-For-Me",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38115849",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Die Augen lügen nie",
+      "artist": "Blend (29)",
+      "label": "Vinyl Digital",
+      "genres": [
+        "Hip Hop"
+      ],
+      "styles": [
+        "Boom Bap",
+        "Thug Rap"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Germany",
+      "catno": "",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38115849-Blend-Die-Augen-l%C3%BCgen-nie",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38956694",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Concern And Simplicity Volume 1: Original Recordings, 1981–1986",
+      "artist": "Lotti Tauber",
+      "label": "Freedom To Spend",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [
+        "Minimalism",
+        "Impressionist"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP, Compilation, Limited Edition",
+      "country": "US",
+      "catno": "FTS030",
+      "cover": "https://i.discogs.com/Y150JVX6D0JwpauE_Xy7ZzM2ffqWRsjHycwS0Gqt9hM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTU2/Njk0LTE3OTQ0MTg1/NDItNTgxNi5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38956694-Lotti-Tauber-Concern-And-Simplicity-Volume-1-Original-Recordings-19811986-",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38219319",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Beats For Brothels, Vol. 9",
+      "artist": "The Doppelgangaz",
+      "label": "Groggy Pack Entertainment, LLC.",
+      "genres": [
+        "Hip Hop"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "US",
+      "catno": "GPE150",
+      "cover": "https://i.discogs.com/yjbmiZhurKwa6d_AHj7m-VixwAj9A4wfjCrhPcCSojY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjE5/MzE5LTE3ODc0MDkx/MjUtNDUzNi5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38219319-The-Doppelgangaz-Beats-For-Brothels-Vol-9",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39454412",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Bass Building",
+      "artist": "Bambu (6)",
+      "label": "Beatrock Music",
+      "genres": [
+        "Hip Hop"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "US",
+      "catno": "BRM064",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39454412-Bambu-Bass-Building",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37192026",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Bach Artillerie",
+      "artist": "Bach Artillerie",
+      "label": "Ernest Jenning Record Co.",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [
+        "Experimental",
+        "Post-Modern"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Worldwide",
+      "catno": "EJRC235",
+      "cover": "https://i.discogs.com/HTqMXfB1BCHsJvbwR91QUqxFXDkNe6CGiJ8m_qrOzlY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTky/MDI2LTE3NzczMjI2/ODMtOTg5Ni5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37192026-Bach-Artillerie-Bach-Artillerie",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37556190",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Bach Arrangements",
+      "artist": "Angela Hewitt",
+      "label": "Hyperion",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [
+        "Baroque",
+        "Romantic"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Europe",
+      "catno": "LPA67309",
+      "cover": "https://i.discogs.com/WGn9bQFO1Yr-0C6r-CFoimzEBV3vZyqf-PuzTDUWxUU/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTU2/MTkwLTE3ODcxOTAz/OTAtOTAxOS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37556190-Angela-Hewitt-Bach-Arrangements",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38792664",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Baby Ghost",
+      "artist": "Jordan Sand",
+      "label": "Hallow Ground",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [
+        "Contemporary",
+        "Experimental",
+        "Drone"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP, Stereo",
+      "country": "Europe",
+      "catno": "HG2606",
+      "cover": "https://i.discogs.com/BT5gnmvoVk2X7TAnG0QVaN7Jvs1vFlizxBASxOiM7T4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Nzky/NjY0LTE3OTI2Njg4/NjctODMyOS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38792664-Jordan-Sand-Baby-Ghost",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39056804",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "BERNARR.",
+      "artist": "Durand Bernarr",
+      "label": "Not On Label",
+      "genres": [
+        "Funk / Soul"
+      ],
+      "styles": [
+        "Contemporary R&B"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "US",
+      "catno": "Durand Bernarr",
+      "cover": "https://i.discogs.com/RD396li3iAC-BEyrQWjQCa6pL0DNXXu3VWn8IzuVVag/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDU2/ODA0LTE3OTQ4ODQw/MzEtNzE5MS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39056804-Durand-Bernarr-BERNARR",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38111454",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Aquí Sempre Tes Casa",
+      "artist": "Dani Cornes",
+      "label": "dotbeat!",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Spain",
+      "catno": "xxx",
+      "cover": "https://i.discogs.com/uktNLcDOsTcWUDYltSwhIX-8PWaV6BrQrLzVH70dUaM/rs:fit/g:sm/q:90/h:462/w:468/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTEx/NDU0LTE3ODYzODM4/MTktODEyNS5wbmc.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38111454-Dani-Cornes-Aqu%C3%AD-Sempre-Tes-Casa",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38059440",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Anomalie Pt. II",
+      "artist": "Madeline Juno",
+      "label": "Embassy Of Music",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Germany",
+      "catno": "4251777716458",
+      "cover": "https://i.discogs.com/Lle3eyNAvkI2YQmrGGuHaN6at8jnzzQLw08dHSVzSk0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDU5/NDQwLTE3ODYxMDc2/MTQtNTIzOC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38059440-Madeline-Juno-Anomalie-Pt-II",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-38871207",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Allvei",
+      "artist": "Allvei",
+      "label": "Vibrasjon",
+      "genres": [
+        "Jazz"
+      ],
+      "styles": [
+        "Free Jazz"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Norway",
+      "catno": "003",
+      "cover": "https://i.discogs.com/QnPy5UmppkfEpkOpbNC_-1875niar7DuPbBPF0DqwMY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODcx/MjA3LTE3OTMyNzI1/MTYtNDY0NC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/38871207-Allvei-Allvei",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39057497",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "All I Want For Christmas Is You / Christmas (Baby Please Come Home)",
+      "artist": "E.V.",
+      "label": "Pony Canyon",
+      "genres": [
+        "Reggae"
+      ],
+      "styles": [
+        "Holiday"
+      ],
+      "year": "2026",
+      "format": "Vinyl, 7\"",
+      "country": "Japan",
+      "catno": "JS7S518",
+      "cover": "https://i.discogs.com/x1ck1fwvUaJgYcMNHATRinNKlb4Cdcnyw3FfZEtHt_s/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDU3/NDk3LTE3OTQ4OTYw/NDUtMzM5OC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39057497-EV-All-I-Want-For-Christmas-Is-You-Christmas-Baby-Please-Come-Home",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37161141",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "All Fruits Ripe",
+      "artist": "The 18th Parallel",
+      "label": "Fruits Records",
+      "genres": [
+        "Reggae"
+      ],
+      "styles": [
+        "Reggae",
+        "Roots Reggae",
+        "Dub"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Switzerland",
+      "catno": "FTR074",
+      "cover": "https://i.discogs.com/m--qUYRFyLIrJqPYCEWGZxDhuxEhEadFTPNRrfNyA60/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTYx/MTQxLTE3NzcwMzU1/NjEtNzk1My5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37161141-The-18th-Parallel-All-Fruits-Ripe",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37710642",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Aktionspotentiale",
+      "artist": "T/S Sterndolph",
+      "label": "Diskoteket Øverste Kirugiske",
+      "genres": [
+        "Jazz"
+      ],
+      "styles": [
+        "Spiritual Jazz",
+        "Free Jazz",
+        "Spoken Word",
+        "Poetry"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Denmark",
+      "catno": "D.Ø.K.#003",
+      "cover": "https://i.discogs.com/iXEA4e0mV_BSMLAPRJeZ1Z4hDciXsad59ol3pLc0sZ8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzEw/NjQyLTE3ODIzMjYx/MjYtNDc4OS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37710642-TS-Sterndolph-Aktionspotentiale",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-39165717",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Adventure Way Symphonic Suite",
+      "artist": "London Symphony Orchestra, Philippe Rombi",
+      "label": "Polydor",
+      "genres": [
+        "Classical"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "France & Benelux",
+      "catno": "00050087599980",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39165717-London-Symphony-Orchestra-Philippe-Rombi-Adventure-Way-Symphonic-Suite",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-37668660",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Ability",
+      "artist": "Papa Curly",
+      "label": "Roll & Record",
+      "genres": [
+        "Reggae"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, 7\"",
+      "country": "France",
+      "catno": "RAR019",
+      "cover": "https://i.discogs.com/2KyTlbi_zs6d1l9UK1-otFej9r2EuxqaJGXnht18Ydo/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjY4/NjYwLTE3ODE4ODEy/NjctNDUxOS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/37668660-Papa-Curly-Ability",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "discogs-36621010",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "A Gentle Reminder",
+      "artist": "These Things Happen",
+      "label": "Corbett vs. Dempsey",
+      "genres": [
+        "Jazz"
+      ],
+      "styles": [],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "US",
+      "catno": "CvsDLP015",
+      "cover": "https://i.discogs.com/pcBPmohcMsQUk4cAmvnSYj0v-pLfg9pSHRSmUzI7Uqk/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjIx/MDEwLTE3NzIxMzcw/NDMtODAxMC5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/36621010-These-Things-Happen-A-Gentle-Reminder",
+      "first_seen": "2026-12-17"
+    },
     {
       "id": "discogs-38908116",
       "source": "discogs",
@@ -1443,7 +2655,7 @@
       "format": "Vinyl, LP",
       "country": "UK",
       "catno": "WGT11-LP-001V",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38111313-Crying-Loser-The-Ick",
       "first_seen": "2026-12-16"
@@ -1737,7 +2949,7 @@
       "format": "Vinyl, 12\"",
       "country": "Unknown",
       "catno": "THANGLONG01",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38079813-Unknown-Artist-Thang-Long-01",
       "first_seen": "2026-12-16"
@@ -2378,7 +3590,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "IRFT60297-1",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37147293-Proof-Searching-For-Jerry-Garcia",
       "first_seen": "2026-12-16"
@@ -2601,7 +3813,7 @@
       "format": "Vinyl, 12\"",
       "country": "Romania",
       "catno": "COSMOZ004",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36476005-Silat-Beksi-Daniel-Broesecke-Rhythm-Tribe-EP",
       "first_seen": "2026-12-16"
@@ -2960,7 +4172,7 @@
       "format": "Vinyl, LP",
       "country": "Germany",
       "catno": "FLI13-185",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37072497-Das-Blanke-Extrem-Prek%C3%A4r",
       "first_seen": "2026-12-16"
@@ -2982,7 +4194,7 @@
       "format": "Vinyl, 12\"",
       "country": "Switzerland",
       "catno": "MMM42",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39248460-Man-Power-Powerhouse-EP",
       "first_seen": "2026-12-16"
@@ -3115,7 +4327,7 @@
       "format": "Vinyl, 12\"",
       "country": "Germany",
       "catno": "PSIA002",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37314390-Various-Phantasia-002",
       "first_seen": "2026-12-16"
@@ -3227,7 +4439,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "RRV2211",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38801676-Bloodgood-Out-Of-The-Darkness",
       "first_seen": "2026-12-16"
@@ -3362,7 +4574,7 @@
       "format": "Vinyl, 12\"",
       "country": "Germany",
       "catno": "CRM349",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37162626-Hardt-Antoine-Ft-Charlotte-OC-One-More-Night",
       "first_seen": "2026-12-16"
@@ -3408,7 +4620,7 @@
       "format": "Vinyl, 10\"",
       "country": "UK",
       "catno": "PLAYME10012",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37473669-Kumarachi-On-Sight",
       "first_seen": "2026-12-16"
@@ -3541,7 +4753,7 @@
       "format": "Vinyl, 12\"",
       "country": "UK",
       "catno": "KF387",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37381569-Nebula2-New-Remixes-EP",
       "first_seen": "2026-12-16"
@@ -3609,7 +4821,7 @@
       "format": "Vinyl, 7\"",
       "country": "Unknown",
       "catno": "NJS002",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38288310-Ready-For-The-World-Today-New-Jack-Swing-Vol-2",
       "first_seen": "2026-12-16"
@@ -4426,7 +5638,7 @@
       "format": "Vinyl, 12\"",
       "country": "Unknown",
       "catno": "HW032",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37306887-Various-Lost-Housetracks-Vol-9",
       "first_seen": "2026-12-16"
@@ -4674,7 +5886,7 @@
       "format": "Vinyl, 12\"",
       "country": "UK",
       "catno": "SBB009",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39413572-Smokey-Bubblin-B-Limited-DJ-Edition-Vol1",
       "first_seen": "2026-12-16"
@@ -4810,7 +6022,7 @@
       "format": "Vinyl, 12\"",
       "country": "Worldwide",
       "catno": "DREA026",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37701198-RVDMNTL-La-Fuerza-De-Mostrarse-Vulnerable",
       "first_seen": "2026-12-16"
@@ -5231,7 +6443,7 @@
       "format": "Vinyl, 12\"",
       "country": "Belgium",
       "catno": "TOKEN140",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37330956-Krz-Inferno",
       "first_seen": "2026-12-16"
@@ -5521,7 +6733,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "CCM247471",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39441578-Franni-Cash-Here-I-Am-",
       "first_seen": "2026-12-16"
@@ -5610,7 +6822,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "WKC - 754973-1",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37957059-Ryan-Hamilton-Haunted-By-American-Dreams",
       "first_seen": "2026-12-16"
@@ -5901,7 +7113,7 @@
       "format": "Vinyl, LP",
       "country": "Unknown",
       "catno": "STHR-087",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36629566-Good-City-Lie-Still-Good-City-Lie-Still",
       "first_seen": "2026-12-16"
@@ -6253,7 +7465,7 @@
       "format": "Vinyl, LP",
       "country": "Sweden",
       "catno": "NKF005",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37372944-Fighting-Mad-Fighting-Mad",
       "first_seen": "2026-12-16"
@@ -6337,7 +7549,7 @@
       "format": "Vinyl, 12\"",
       "country": "Netherlands",
       "catno": "RRR016CD",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37580607-Various-FW-2526",
       "first_seen": "2026-12-16"
@@ -6654,7 +7866,7 @@
       "format": "Vinyl, 12\"",
       "country": "Germany",
       "catno": "ARTSW012",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38585862-Judas-Disrupted-EP",
       "first_seen": "2026-12-16"
@@ -6743,7 +7955,7 @@
       "format": "Vinyl, LP",
       "country": "Finland",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39006272-Onomatopoeia-Macronympha-Grunt-David-Blindcunt",
       "first_seen": "2026-12-16"
@@ -6785,7 +7997,7 @@
       "format": "Vinyl, LP",
       "country": "Unknown",
       "catno": "LTR012",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38663481-Sarcoma-Dancefloorreaction",
       "first_seen": "2026-12-16"
@@ -6832,7 +8044,7 @@
       "format": "Vinyl, LP",
       "country": "UK",
       "catno": "LOST071LP",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38108436-Daem%C3%B6nik-Fonce-DF-II",
       "first_seen": "2026-12-16"
@@ -7148,7 +8360,7 @@
       "format": "Vinyl, 12\", Promo",
       "country": "US",
       "catno": "SPRO96-46",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37938624-Linda-Clifford-Build-A-Fire",
       "first_seen": "2026-12-16"
@@ -7213,7 +8425,7 @@
       "format": "Vinyl, LP",
       "country": "Spain",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39133983-Rels-B-Boys-Dont-Cry",
       "first_seen": "2026-12-16"
@@ -7733,7 +8945,7 @@
       "format": "Vinyl, 12\"",
       "country": "UK",
       "catno": "BIASNC003",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38786163-Zed-Bias-Archives-Volume-Two",
       "first_seen": "2026-12-16"
@@ -7871,7 +9083,7 @@
       "format": "Vinyl, 12\"",
       "country": "Unknown",
       "catno": "ASTRA 001",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38453970-DJ-Strangelove-Amor-Fati",
       "first_seen": "2026-12-16"
@@ -7980,7 +9192,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39037484-Candylion-Already-Dead",
       "first_seen": "2026-12-16"
@@ -8624,7 +9836,7 @@
       "format": "Vinyl, LP",
       "country": "Iceland",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37786404-%C3%8Dvar-Klausen-%C3%8Dvar-Klausen",
       "first_seen": "2026-12-15"
@@ -8730,7 +9942,7 @@
       "format": "Vinyl, LP, Album, Stereo",
       "country": "Unknown",
       "catno": "5021732954954",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38360136-Matteo-Myderwyk-nocturnal-blues",
       "first_seen": "2026-12-15"
@@ -9489,7 +10701,7 @@
       "format": "Vinyl, LP",
       "country": "Japan",
       "catno": "RINR26",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37552089-Kazuma-Fujimoto-Masaki-Hayashi-Unfolding-In-Time",
       "first_seen": "2026-12-15"
@@ -9509,7 +10721,7 @@
       "format": "Vinyl, LP",
       "country": "Italy",
       "catno": "B0HMHT1XWQ",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39136503-Margherita-Vicario-Un-Tripudio-di-Pelle-E-Di-Baci",
       "first_seen": "2026-12-15"
@@ -9553,7 +10765,7 @@
       "format": "Vinyl, 7\"",
       "country": "US",
       "catno": "WSS011",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38711922-Will-Sessions-Monica-Blaire-TricksFlow-State",
       "first_seen": "2026-12-15"
@@ -9598,7 +10810,7 @@
       "format": "Vinyl, 7\", 45 RPM",
       "country": "UK",
       "catno": "CITY115",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39426862-Eddie-Giles-Tingling",
       "first_seen": "2026-12-15"
@@ -9706,7 +10918,7 @@
       "format": "Vinyl, LP",
       "country": "Germany",
       "catno": "KDR 002-2",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39409543-Kissin-Dynamite-The-Big-Goodbye",
       "first_seen": "2026-12-15"
@@ -10516,7 +11728,7 @@
       "format": "Vinyl, LP",
       "country": "Unknown",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37092111-Valentin-Liechti-Trio-N-O-W-What",
       "first_seen": "2026-12-15"
@@ -10710,7 +11922,7 @@
       "format": "Vinyl, LP, Album, Stereo",
       "country": "UK",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37172568-Thomas-Lemmer-Moments-in-Stillness",
       "first_seen": "2026-12-15"
@@ -10926,7 +12138,7 @@
       "format": "Vinyl, LP, Reissue",
       "country": "Europe",
       "catno": "487 1810 028948718108",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37180038-Luciano-Pavarotti-Luciano-Pavarotti-Sings-Tenor-Arias-",
       "first_seen": "2026-12-15"
@@ -10988,7 +12200,7 @@
       "format": "Vinyl, LP",
       "country": "France",
       "catno": "FF0083",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38217093-Various-Love-Classical-Music",
       "first_seen": "2026-12-15"
@@ -11188,7 +12400,7 @@
       "format": "Vinyl, LP",
       "country": "Netherlands",
       "catno": "DCA240633",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37556430-Lise-Davidsen-James-Baillieu-Live-At-The-Met",
       "first_seen": "2026-12-15"
@@ -11210,7 +12422,7 @@
       "format": "Vinyl, LP",
       "country": "Switzerland",
       "catno": "UTR 5260",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37436901-Immerweiter-Live-At-Morphine-Raum",
       "first_seen": "2026-12-15"
@@ -12048,7 +13260,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "L-LFMB001",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37574346-John-Wells-I-Dont-Wanna-Die-Pt-1-2",
       "first_seen": "2026-12-15"
@@ -12417,7 +13629,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "TPLP2021LTD",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39431542-Kaktus-Einarsson-Factoid-Happiness",
       "first_seen": "2026-12-15"
@@ -12635,7 +13847,7 @@
       "format": "Vinyl, 7\", Single",
       "country": "Russia",
       "catno": "КЛЮС008",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38971553-St-Petersburg-Ska-Jazz-Review-Dehumanized",
       "first_seen": "2026-12-15"
@@ -13684,7 +14896,7 @@
       "format": "Vinyl, LP, Compilation",
       "country": "UK",
       "catno": "ACRSLP1698",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37952781-The-Miracles-You-Better-Shop-Around-The-Early-A-Sides-1958-62",
       "first_seen": "2026-12-14"
@@ -14035,7 +15247,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "MXTO1111",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38384463-Shane-Sato-Wavelength",
       "first_seen": "2026-12-14"
@@ -14349,7 +15561,7 @@
       "format": "Vinyl, LP",
       "country": "Unknown",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39420730-Youngblood-Brass-Band-Unlearn",
       "first_seen": "2026-12-14"
@@ -17514,7 +18726,7 @@
       "format": "Vinyl, 12\"",
       "country": "UK",
       "catno": "FXPLY026",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37621503-Nina-Internal-Makeup",
       "first_seen": "2026-12-14"
@@ -18219,7 +19431,7 @@
       "format": "Vinyl, LP",
       "country": "Iceland",
       "catno": "SMJ7LP",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37786314-Mikael-M%C3%A1ni-%C3%81smundsson-Half-Sun",
       "first_seen": "2026-12-14"
@@ -18252,7 +19464,7 @@
       "region": "overseas",
       "title": "Guérir",
       "artist": "Marguerite (18)",
-      "label": "Sony Music Entertainment",
+      "label": "Sony Music",
       "genres": [
         "Pop"
       ],
@@ -18263,7 +19475,7 @@
       "format": "Vinyl, LP",
       "country": "France",
       "catno": "19958460951",
-      "cover": "https://i.discogs.com/WoEyAr23Zfe3UBwt8k-ZVzuQez6OSFFbcT9HmMF1djQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzQ1/NjA2LTE3OTIyMzA1/NDctMzMzMi5qcGVn.jpeg",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38745606-Marguerite-Gu%C3%A9rir",
       "first_seen": "2026-12-14"
@@ -18532,7 +19744,7 @@
       "format": "Vinyl, 12\"",
       "country": "France",
       "catno": "ORCI03",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38048406-Various-From-The-Vaults-Vol1",
       "first_seen": "2026-12-14"
@@ -20405,7 +21617,7 @@
       "format": "Vinyl, 12\"",
       "country": "US",
       "catno": "WSS013",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38711949-Will-Sessions-Monica-Blaire-Astral-Disciples",
       "first_seen": "2026-12-14"
@@ -21306,7 +22518,7 @@
       "format": "Vinyl, LP, Reissue, Stereo",
       "country": "Europe",
       "catno": "487 1812 028948718122",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37179699-Luciano-Pavarotti-Versimo-Arias-",
       "first_seen": "2026-12-13"
@@ -21910,7 +23122,7 @@
       "format": "Vinyl, LP",
       "country": "Worldwide",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39408670-David-A-Stewart-The-Way-It-Was-Back-Then",
       "first_seen": "2026-12-13"
@@ -23037,7 +24249,7 @@
       "format": "Vinyl, LP",
       "country": "Finland",
       "catno": "SK001",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39078056-Tommy-Lindgren-Metropolis-Sininen-Kaupunki",
       "first_seen": "2026-12-13"
@@ -24871,7 +26083,7 @@
       "format": "Vinyl, LP",
       "country": "Europe",
       "catno": "4869128",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39117492-Daniil-Trifonov-Mi-Historia-Americana-Sur-The-Encores",
       "first_seen": "2026-12-13"
@@ -26959,7 +28171,7 @@
       "format": "Vinyl, LP",
       "country": "France",
       "catno": "5710647",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38755596-Lisa-Pariente-Effets-Secondaires",
       "first_seen": "2026-12-13"
@@ -27203,7 +28415,7 @@
       "format": "Vinyl, LP",
       "country": "France",
       "catno": "3700551787302",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39406543-Alpha-Wann-Du-pain-et-des-jeux-",
       "first_seen": "2026-12-13"
@@ -27381,7 +28593,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "SP240",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39032948-Twin-Talk-Delights",
       "first_seen": "2026-12-13"
@@ -27700,7 +28912,7 @@
       "format": "Vinyl, LP",
       "country": "France",
       "catno": "783 890",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37591434-Philip-Catherine-Concert-In-Capbreton",
       "first_seen": "2026-12-13"
@@ -28208,7 +29420,7 @@
       "format": "Vinyl, LP",
       "country": "Unknown",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38788749-Taste-Nate-Bodega-Cats",
       "first_seen": "2026-12-13"
@@ -30467,7 +31679,7 @@
       "format": "Vinyl, LP, Album",
       "country": "UK",
       "catno": "DEMREC1340",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37678935-Average-White-Band-Soul-Searching-50th-Anniversary",
       "first_seen": "2026-12-12"
@@ -31249,7 +32461,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "EHR-065",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38684994-VV-Lightbody-Period-Piece",
       "first_seen": "2026-12-12"
@@ -31583,7 +32795,7 @@
       "format": "Vinyl, LP, Vinyl, LP",
       "country": "US",
       "catno": "CH184",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36704107-The-Mars-Volta-Noctourniquet",
       "first_seen": "2026-12-12"
@@ -32707,7 +33919,7 @@
       "format": "Vinyl, LP, Picture Disc",
       "country": "Europe",
       "catno": "DGLP4868901PD",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39402691-David-Garrett-Immortal",
       "first_seen": "2026-12-12"
@@ -33100,7 +34312,7 @@
       "format": "Vinyl, LP",
       "country": "Europe",
       "catno": "00488-MMI",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38224962-Various-Great-Ladies-Of-Jazz",
       "first_seen": "2026-12-12"
@@ -33995,7 +35207,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "EH-2",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38030082-Emma-Harner-Evening-Star",
       "first_seen": "2026-12-12"
@@ -34015,7 +35227,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37950660-Edo-G-Fokis-European-Union",
       "first_seen": "2026-12-12"
@@ -34263,7 +35475,7 @@
       "format": "Vinyl, LP",
       "country": "Spain",
       "catno": "GG2026LP",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39094506-Guillem-Gisbert-El-Detector-De-Mentides",
       "first_seen": "2026-12-12"
@@ -34434,7 +35646,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "LVT002",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37592088-TaRaach-During-Xhe-Time",
       "first_seen": "2026-12-12"
@@ -34480,7 +35692,7 @@
       "format": "Vinyl, LP",
       "country": "Switzerland",
       "catno": "K-008.264.5",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37093284-Re-Ghoster-Dreaming-With-The-Lights-On",
       "first_seen": "2026-12-12"
@@ -35040,7 +36252,7 @@
       "format": "Vinyl, 7\"",
       "country": "UK",
       "catno": "LRK-39",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36648622-Denver-Cuss-Crossed-My-Mind-You-Dont-Get-It",
       "first_seen": "2026-12-12"
@@ -35705,7 +36917,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "AMA066",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36507616-Ishmael-Ali-Burn-The-Plastic-Sell-The-Copper",
       "first_seen": "2026-12-12"
@@ -35878,7 +37090,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "BW031",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37423020-Em-Spel-Bird-or-Snake",
       "first_seen": "2026-12-12"
@@ -36116,7 +37328,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "ISC-240746",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39013646-DaBaby-Be-More-Grateful",
       "first_seen": "2026-12-12"
@@ -36386,7 +37598,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "ANI-15",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37353294-Lumidee-Almost-Famous",
       "first_seen": "2026-12-12"
@@ -36664,7 +37876,7 @@
       "format": "Vinyl, LP",
       "country": "Europe",
       "catno": "4849018",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39400519-Katia-Marielle-Lab%C3%A8que-55",
       "first_seen": "2026-12-12"
@@ -37035,7 +38247,7 @@
       "format": "Vinyl, LP",
       "country": "Netherlands",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38040807-Kleine-Jay-Cartes-Wie-Wat-Bewaart",
       "first_seen": "2026-12-11"
@@ -37504,7 +38716,7 @@
       "format": "Vinyl, LP",
       "country": "USA & Europe",
       "catno": "SDR18139",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36478294-Adi%C3%B3s-Cometa-Un-Destello-De-Luz",
       "first_seen": "2026-12-11"
@@ -37572,7 +38784,7 @@
       "format": "Vinyl, LP",
       "country": "Italy",
       "catno": "BS108",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38992349-Tulei-Tulei-",
       "first_seen": "2026-12-11"
@@ -37918,7 +39130,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "WINCHD101",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38114934-Winched-Theatre-For-The-Upper-Class",
       "first_seen": "2026-12-11"
@@ -38049,7 +39261,7 @@
       "format": "Vinyl, LP",
       "country": "Worldwide",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39225195-Agriculture-The-Spiritual-Sound-Live-In-Europe-2026",
       "first_seen": "2026-12-11"
@@ -38291,7 +39503,7 @@
       "format": "Vinyl, LP",
       "country": "France",
       "catno": "FF0097",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38224947-Kool-The-Gang-The-Live-Experience",
       "first_seen": "2026-12-11"
@@ -38314,7 +39526,7 @@
       "format": "Vinyl, LP",
       "country": "UK, Europe & US",
       "catno": "DK 191",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36944007-Chalk-Hands-The-Line-That-Shapes-The-Coast-Of-Us",
       "first_seen": "2026-12-11"
@@ -39195,7 +40407,7 @@
       "format": "Vinyl, LP",
       "country": "Germany",
       "catno": "TSR099",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37634706-Koufax-Strugglers",
       "first_seen": "2026-12-11"
@@ -40334,7 +41546,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37688052-The-Lousekateers-Sayonara-Dude",
       "first_seen": "2026-12-11"
@@ -40976,7 +42188,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39062087-Dave-East-Price-Of-Pain",
       "first_seen": "2026-12-11"
@@ -41244,7 +42456,7 @@
       "format": "Vinyl, LP, Album",
       "country": "UK",
       "catno": "TH07",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38284785-Philip-Corner-Passage-Through-A-Ritual",
       "first_seen": "2026-12-11"
@@ -41333,7 +42545,7 @@
       "format": "Vinyl, LP",
       "country": "Sweden",
       "catno": "HOOBLP138",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38102736-Nils-Berg-Norrbotten-Big-Band-Paid-To-Cry",
       "first_seen": "2026-12-11"
@@ -41650,7 +42862,7 @@
       "format": "Vinyl, 7\"",
       "country": "Worldwide",
       "catno": "BF-011",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38897376-Reflex-No-Time-Left",
       "first_seen": "2026-12-11"
@@ -41927,7 +43139,7 @@
       "format": "Vinyl, LP",
       "country": "Canada",
       "catno": "HED-075",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37124388-Duane-Regretzky-Mind-Palace",
       "first_seen": "2026-12-11"
@@ -42813,7 +44025,7 @@
       "format": "Vinyl, LP",
       "country": "Germany",
       "catno": "046",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38801268-Antti-Virtaranta-J-7-Q-W-3--9",
       "first_seen": "2026-12-11"
@@ -45545,7 +46757,7 @@
       "format": "Vinyl, LP",
       "country": "Worldwide",
       "catno": "RLP-1120",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39101424-Chet-Baker-Chet-Baker-Sings",
       "first_seen": "2026-12-11"
@@ -45702,7 +46914,7 @@
       "format": "Vinyl, LP, Album",
       "country": "US",
       "catno": "Mana - 002",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37623678-Benyamin-Nuss-Ramon-Van-Engelenhoven-Castlevania-Piano-Collections",
       "first_seen": "2026-12-11"
@@ -46138,7 +47350,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "WCR 172",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36983820-Paula-Kelley-Blinking-As-The-Starlight-Burns-Out",
       "first_seen": "2026-12-11"
@@ -46245,7 +47457,7 @@
       "format": "Vinyl, 5\"",
       "country": "US",
       "catno": "H 169",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39120828-Sissy-Spacek-Biotic",
       "first_seen": "2026-12-11"
@@ -46969,7 +48181,7 @@
       "format": "Vinyl, 7\"",
       "country": "Europe",
       "catno": "RSR-004/OD02245",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37778343-DJ-Robert-Smith-All-my-Dreams",
       "first_seen": "2026-12-11"
@@ -47145,7 +48357,7 @@
       "format": "Vinyl, LP",
       "country": "UK",
       "catno": "MANP 001LP",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37140561-Chali-2NA-Krafty-Kuts-Adventures-Of-A-Reluctant-Superhero",
       "first_seen": "2026-12-11"
@@ -47278,7 +48490,7 @@
       "format": "Vinyl, LP, Album",
       "country": "UK",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39195507-Dame-Atlas-ACT-I",
       "first_seen": "2026-12-11"
@@ -48263,7 +49475,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "L-BSE005",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39053987-AmirSaysNothing-We-Are-Who-We-Say-We-Are",
       "first_seen": "2026-12-10"
@@ -48667,7 +49879,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "RSTRM 837",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36994143-Baro-Sura-Today-Always",
       "first_seen": "2026-12-10"
@@ -49586,7 +50798,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "FRM-7268",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36744637-Billy-Cobham-Spectrum",
       "first_seen": "2026-12-10"
@@ -50633,7 +51845,7 @@
       "format": "Vinyl, LP",
       "country": "Sweden",
       "catno": "AR12\"531",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38990798-Vit-P%C3%A4ls-Riddare-och-trumpeter",
       "first_seen": "2026-12-10"
@@ -51109,7 +52321,7 @@
       "format": "Vinyl, LP, Album",
       "country": "US",
       "catno": "IBA-LP008",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37004610-Alban-Berg-Anton-Webern-Pierre-Boulez-Idil-Biret-Piano-Sonata-Op-1-Variations-Op-27-Piano-Sonata-No-",
       "first_seen": "2026-12-10"
@@ -52045,7 +53257,7 @@
       "format": "Vinyl, LP",
       "country": "Belgium",
       "catno": "WMM 1126",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39285869-Wim-Mertens-Ma-Soeur-Masculin",
       "first_seen": "2026-12-10"
@@ -52484,28 +53696,6 @@
       "first_seen": "2026-12-10"
     },
     {
-      "id": "discogs-39286247",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Let´s Find Those Parrots In The Sky",
-      "artist": "Qualm (10)",
-      "label": "Zinnober Records",
-      "genres": [
-        "Jazz"
-      ],
-      "styles": [
-        "Free Jazz"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Germany",
-      "catno": "ZIN001",
-      "cover": "https://i.discogs.com/nLahKkC5g1rLwh3LZR_3FXJUZ_I1ei6ropwPqMGDRYU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjg2/MjQ3LTE3OTY4MTc0/MTAtODEwOS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/39286247-Qualm-Lets-Find-Those-Parrots-In-The-Sky",
-      "first_seen": "2026-12-10"
-    },
-    {
       "id": "discogs-37394154",
       "source": "discogs",
       "region": "overseas",
@@ -52525,6 +53715,28 @@
       "cover": "https://i.discogs.com/FjJyvK4R2i6WEP7tZm6GfmbholSA7reb7KtI5jrPvJ0/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzk0/MTU0LTE3ODExMjkz/MDUtNTcwOS5qcGVn.jpeg",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37394154-Steve-Bug-Lets-Work",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "discogs-39286247",
+      "source": "discogs",
+      "region": "overseas",
+      "title": "Let's Find Those Parrots In The Sky",
+      "artist": "Qualm (10)",
+      "label": "Zinnober Records",
+      "genres": [
+        "Jazz"
+      ],
+      "styles": [
+        "Free Jazz"
+      ],
+      "year": "2026",
+      "format": "Vinyl, LP",
+      "country": "Germany",
+      "catno": "ZIN001",
+      "cover": "https://i.discogs.com/nLahKkC5g1rLwh3LZR_3FXJUZ_I1ei6ropwPqMGDRYU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjg2/MjQ3LTE3OTY4MTc0/MTAtODEwOS5qcGVn.jpeg",
+      "buy_name": "Discogs",
+      "buy_url": "https://www.discogs.com/release/39286247-Qualm-Lets-Find-Those-Parrots-In-The-Sky",
       "first_seen": "2026-12-10"
     },
     {
@@ -53489,7 +54701,7 @@
       "format": "Vinyl, LP",
       "country": "Slovakia",
       "catno": "632964",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37561689-Schyzomandias7x-HENGOVER",
       "first_seen": "2026-12-10"
@@ -54546,7 +55758,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38545386-Scoochie-Boochie-Dad-Quest",
       "first_seen": "2026-12-10"
@@ -56148,7 +57360,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "LP-577R-5996",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38794089-Sonelius-Smith-And-Adam-Kahan-Well-Let-You-Know-When-We-Find-Out-",
       "first_seen": "2026-12-09"
@@ -56255,7 +57467,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36542599-Andy-Mineo-Uncomfortable",
       "first_seen": "2026-12-09"
@@ -56795,7 +58007,7 @@
       "format": "Vinyl, 12\"",
       "country": "UK",
       "catno": "NATURE005HBR",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36000364-DJ-Nature-SuperStar",
       "first_seen": "2026-12-09"
@@ -57152,7 +58364,7 @@
       "format": "Vinyl, 12\", Reissue",
       "country": "US",
       "catno": "JIH-1005",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36816259-Risco-Connection-Sitting-In-The-Park-Park-Version-Risco-Music-Stopping-Version",
       "first_seen": "2026-12-09"
@@ -57959,7 +59171,7 @@
       "format": "Vinyl, LP",
       "country": "Lithuania",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36652654-Free-Finga-Pick-Up-Line",
       "first_seen": "2026-12-09"
@@ -59728,7 +60940,7 @@
       "format": "Vinyl, LP, Album",
       "country": "France",
       "catno": "4878893",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39003572-Thibault-Cauvin-Alter-Ego",
       "first_seen": "2026-12-09"
@@ -59946,7 +61158,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "EHR013-12",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39002576-Black-Market-A-Black-Market-Dubble-Feature",
       "first_seen": "2026-12-09"
@@ -60503,7 +61715,7 @@
       "format": "Vinyl, LP",
       "country": "UK & Ireland",
       "catno": "SLY002",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/39270516-Sly-The-Family-Drone-With-Love",
       "first_seen": "2026-12-08"
@@ -61248,7 +62460,7 @@
       "format": "Vinyl, LP, Album, Reissue",
       "country": "Europe",
       "catno": "SILLP1485",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38437554-Max-Richter-The-Leftovers-Music-From-The-HBO-Series-Season-One-",
       "first_seen": "2026-12-08"
@@ -61468,7 +62680,7 @@
       "format": "Vinyl, LP",
       "country": "Austria",
       "catno": "HD 054",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37135902-Alligatorman-Swamp-Style",
       "first_seen": "2026-12-08"
@@ -62083,7 +63295,7 @@
       "format": "Vinyl, 12\"",
       "country": "Sweden",
       "catno": "ar12” 523",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38629968-Svart-Katt-Rosta-s%C3%B6nder",
       "first_seen": "2026-12-08"
@@ -62342,7 +63554,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/36336673-Owls-Rare-Birds",
       "first_seen": "2026-12-08"
@@ -62519,7 +63731,7 @@
       "format": "Vinyl, LP, Album, Reissue",
       "country": "Europe",
       "catno": "DEGR-239984",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37794444-Joep-Beving-Prehension",
       "first_seen": "2026-12-08"
@@ -62677,7 +63889,7 @@
       "format": "Vinyl, LP",
       "country": "France",
       "catno": "PN 0125",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37503915-Emmanuel-Lalande-Pianoise-Ou-Le-Piano-Bien-Bruit%C3%A9",
       "first_seen": "2026-12-08"
@@ -63336,7 +64548,7 @@
       "format": "Vinyl, 12\", Vinyl, 7\"",
       "country": "Poland",
       "catno": "0199957837545",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38803329-Sobel-Napisz-Jak-B%C4%99dziesz",
       "first_seen": "2026-12-08"
@@ -63473,7 +64685,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "00881061360988",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38883486-John-Legend-Muse",
       "first_seen": "2026-12-08"
@@ -63822,7 +65034,7 @@
       "format": "Vinyl, LP",
       "country": "US",
       "catno": "IARC0111",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37423224-Kalia-Vandever-Mana",
       "first_seen": "2026-12-08"
@@ -64562,7 +65774,7 @@
       "format": "Vinyl, LP, Album, Stereo",
       "country": "Australia",
       "catno": "ABCL0137LP",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
+      "cover": "https://st.discogs.com/7cd709ce153b4bad8c2de61034fab5d648b87ce9/images/spacer.gif",
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/38188266-John-Luther-Adams-Australian-Chamber-Orchestra-Horizon",
       "first_seen": "2026-12-08"
@@ -65165,1210 +66377,6 @@
       "buy_name": "Discogs",
       "buy_url": "https://www.discogs.com/release/37385886-Thee-Marloes-Di-Hotel-Malibu",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-37596096",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Destroy All Melody Vol.2",
-      "artist": "Puppy Love Bomb",
-      "label": "Rattlesnake Japan Records",
-      "genres": [
-        "Rock"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Japan",
-      "catno": "RS2LP",
-      "cover": "https://i.discogs.com/t0yB_BicHIrFijFCDWiidShuq4rSdnilbZqz93mv5NY/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTk2/MDk2LTE3ODM2MDE5/NTMtMzU5My5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37596096-Puppy-Love-Bomb-Destroy-All-Melody-Vol2",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-38522946",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Dancehall Schwof",
-      "artist": "Moskovskaya",
-      "label": "Sunny Bastards",
-      "genres": [
-        "Reggae"
-      ],
-      "styles": [
-        "Ska"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Germany",
-      "catno": "SBLP285",
-      "cover": "https://i.discogs.com/0ExT_5zrqtgUCcsiDKnVZOu6fMba4FZeCIL8TgTcJGQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTIy/OTQ2LTE3OTAyODU1/NjQtNzM3Ny5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38522946-Moskovskaya-Dancehall-Schwof",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-38063655",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Copa Astral",
-      "artist": "Fabio Santanna (2)",
-      "label": "Onda Boa",
-      "genres": [
-        "Funk / Soul"
-      ],
-      "styles": [
-        "Boogie",
-        "Disco"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP, Stereo",
-      "country": "Unknown",
-      "catno": "ONDA07",
-      "cover": "https://i.discogs.com/809FoCMy9MkT7PyNqrkZl4KGFNBAelfkDqjTdMfzuPg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDYz/NjU1LTE3OTA4NTI2/ODAtNTE4NC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38063655-Fabio-Santanna-Copa-Astral",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-39076106",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Continuum II, Johann Sebastian Bach",
-      "artist": "Víkingur Ólafsson",
-      "label": "Deutsche Grammophon",
-      "genres": [
-        "Classical"
-      ],
-      "styles": [
-        "Baroque",
-        "Piano"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP, Album",
-      "country": "Europe",
-      "catno": "4868964",
-      "cover": "https://i.discogs.com/X5qhmJ6_Ha7h8nlpt4lZVCMMM5IWW8dKn2wfTz9SisU/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDc2/MTA2LTE3OTUwNjQ2/MTktNDExMS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/39076106-V%C3%ADkingur-%C3%93lafsson-Continuum-II-Johann-Sebastian-Bach",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-38956943",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Cindy Loves, Cindy Grooves",
-      "artist": "Cindy (87)",
-      "label": "Cindy Loves Records",
-      "genres": [
-        "Funk / Soul"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP, Album",
-      "country": "Netherlands",
-      "catno": "none",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38956943-Cindy-Cindy-Loves-Cindy-Grooves",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-37082148",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Chapter 1",
-      "artist": "Sault",
-      "label": "Forever Living Originals",
-      "genres": [
-        "Funk / Soul"
-      ],
-      "styles": [
-        "Contemporary R&B",
-        "Neo Soul"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP, Album",
-      "country": "UK",
-      "catno": "FLO00022LP",
-      "cover": "https://i.discogs.com/XumO5ROcYYwiDj_fDR2_JTg4FXwVb9D-VjJpkQwl6P8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDgy/MTQ4LTE3ODc3NDQ5/MzAtMTA3NS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37082148-Sault-Chapter-1",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-37335828",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Change It Up",
-      "artist": "The Originators",
-      "label": "Not On Label (The Originators Self-released)",
-      "genres": [
-        "Funk / Soul"
-      ],
-      "styles": [
-        "Soul"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP, Stereo",
-      "country": "Netherlands",
-      "catno": "ORI010",
-      "cover": "https://i.discogs.com/z873vTkGgi7giQWicTw0S2aC_axQTmfxTnet2k3O1Oc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzM1/ODI4LTE3Nzg3NTcy/ODQtMTE1MC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37335828-The-Originators-Change-It-Up",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-37938816",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Call Of The Heart",
-      "artist": "Intrigue (3)",
-      "label": "Music Power Records",
-      "genres": [
-        "Funk / Soul"
-      ],
-      "styles": [
-        "Disco"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 12\", Repress",
-      "country": "UK",
-      "catno": "MPRT1",
-      "cover": "https://st.discogs.com/b4c8d7e6ce5e5c4688f1e33cbea951ccd68015ce/images/spacer.gif",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37938816-Intrigue-Call-Of-The-Heart",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-37939008",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Call Of The Heart",
-      "artist": "Intrigue (3)",
-      "label": "Music Power Records",
-      "genres": [
-        "Funk / Soul"
-      ],
-      "styles": [
-        "Disco"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 12\", Repress",
-      "country": "UK",
-      "catno": "MPRT1",
-      "cover": "https://st.discogs.com/d28bc74f8abf43f2c792060868ffdc1977ae6889/images/spacer.gif",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37939008-Intrigue-Call-Of-The-Heart",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-38955029",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "CURA",
-      "artist": "Tony Boy (4)",
-      "label": "Warner Music Italy",
-      "genres": [
-        "Hip Hop"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Italy",
-      "catno": "1200214718763",
-      "cover": "https://i.discogs.com/wfU1Y5q8G3fu6-tk0wKifAeGBsA_52Xl0Fgc0rn7cCg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTU1/MDI5LTE3OTM5OTY5/ODMtMzM1Ni5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38955029-Tony-Boy-CURA",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-37163835",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Broadcast Berlin",
-      "artist": "Amy Winehouse",
-      "label": "Expensive Woodland Recordings",
-      "genres": [
-        "Funk / Soul"
-      ],
-      "styles": [
-        "Rhythm & Blues"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP, Unofficial Release",
-      "country": "Unknown",
-      "catno": "EWR054LP",
-      "cover": "https://i.discogs.com/fsSV7cpWfrqxcSwY6nGY9nn7CDdggkAZc77ii7SqB8A/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTYz/ODM1LTE3ODgxOTMy/MjktMTg5OS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37163835-Amy-Winehouse-Broadcast-Berlin",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-39274026",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Bluish Bag",
-      "artist": "The Sand Dollars",
-      "label": "Pangea International Recording Co.",
-      "genres": [
-        "Funk / Soul"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, 7\"",
-      "country": "US",
-      "catno": "PAN-1003",
-      "cover": "https://i.discogs.com/1ZyaOpjAP7auiZFkGXzidKfSRs0fQ1O14Se68EpBIDA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjc0/MDI2LTE3OTY3MDc5/MzktMjEzNy5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/39274026-The-Sand-Dollars-Bluish-Bag",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-38992175",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Blame It All On You",
-      "artist": "Sladek",
-      "label": "SLDK Records",
-      "genres": [
-        "Funk / Soul"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, 7\"",
-      "country": "Austria",
-      "catno": "SLDK-009",
-      "cover": "https://i.discogs.com/h94qnlxpHScxBTwi99lFVLHQ6wE3FEfKuNVkEgVe4yQ/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTky/MTc1LTE3OTQzMjA5/MTYtMTc3My5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38992175-Sladek-Blame-It-All-On-You",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-37584978",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Best Of",
-      "artist": "Pablo Moses",
-      "label": "Baco Records",
-      "genres": [
-        "Reggae"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP, Compilation",
-      "country": "France",
-      "catno": "LPAB3LP",
-      "cover": "https://i.discogs.com/3LuhLknanaT7ran0ICIVWJhJmS7UbphWr96i0ISfrGA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTg0/OTc4LTE3ODEwNDE5/NzEtOTU4NC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37584978-Pablo-Moses-Best-Of",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-39174141",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Balta tamsa",
-      "artist": "Dominykas Digimas, Lora Kmieliauskaitė",
-      "label": "Green Lakes Pressing",
-      "genres": [
-        "Classical"
-      ],
-      "styles": [
-        "Contemporary",
-        "Minimalism"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Lithuania",
-      "catno": "",
-      "cover": "https://i.discogs.com/hwDmOfIE8bWETfanAeROZzyRjFmKgfrLJZsvGKf2Ih0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTc0/MTQxLTE3OTU4Njc4/NzEtOTI2OC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/39174141-Dominykas-Digimas-Lora-Kmieliauskait%C4%97-Balta-tamsa",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "gimbab-33781",
-      "source": "gimbab",
-      "region": "korea",
-      "title": "Balladyna (Vinyl, ECM Luminessence Series)",
-      "artist": "Tomasz Stanko",
-      "label": "",
-      "genres": [],
-      "styles": [],
-      "year": "",
-      "format": "Vinyl, ECM Luminessence Series",
-      "country": "KR",
-      "catno": "",
-      "cover": "https://cafe24img.poxo.com/gimbabrecords/web/product/big/202612/71293f3f37f6d580cdd31c84f5c38e5a.jpg",
-      "price": "",
-      "buy_name": "김밥레코즈",
-      "buy_url": "https://gimbabrecords.com/product/detail.html?product_no=33781&cate_no=25",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-39168912",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Balancing Act",
-      "artist": "Deuce Hennessy, Chuck Chan",
-      "label": "AppleDizzle",
-      "genres": [
-        "Hip Hop"
-      ],
-      "styles": [
-        "Hardcore Hip-Hop",
-        "Boom Bap"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Netherlands",
-      "catno": "ADR084",
-      "cover": "https://i.discogs.com/cw8jqwLkuEw3ilOCXyJ5bhGgU-j8y4p7SPIsJxkC8Mk/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY4/OTEyLTE3OTU4MTM0/ODQtMjk5My5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/39168912-Deuce-Hennessy-Chuck-Chan-Balancing-Act",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-36867055",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Atravesar El Fuego",
-      "artist": "Fontán",
-      "label": "HDM Management",
-      "genres": [
-        "Pop"
-      ],
-      "styles": [
-        "Indie Pop"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Spain",
-      "catno": "0000",
-      "cover": "https://i.discogs.com/I1KeIxIvxM6Z7sjbaTvjh82NS9uZioeW0GeDuMfV3JM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODY3/MDU1LTE3NzQzNzkx/NDgtMTYzNS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/36867055-Font%C3%A1n-Atravesar-El-Fuego",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-39077408",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Araneida",
-      "artist": "Ninni Poijärvi",
-      "label": "Bluelight Records",
-      "genres": [
-        "Classical"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Finland",
-      "catno": "BLR 33265 1",
-      "cover": "https://i.discogs.com/pvHwUNVEGPc2gUKbYRQTn-0SxQLQPnG3dXGObkYWF5c/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDc3/NDA4LTE3OTUwODEw/MjQtNjg2My5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/39077408-Ninni-Poij%C3%A4rvi-Araneida",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-36838945",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "All The Flowers Have Bloomed",
-      "artist": "Kofi Stone",
-      "label": "Tru Community",
-      "genres": [
-        "Hip Hop"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "UK",
-      "catno": "TC006",
-      "cover": "https://i.discogs.com/ePwhobOnU7jTCpg9eiV25dZvaGOQ2fkrSoHPJ9ztboo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODM4/OTQ1LTE3NzQxMTYz/NzQtOTIwOC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/36838945-Kofi-Stone-All-The-Flowers-Have-Bloomed",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-37973664",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "All In",
-      "artist": "DJ L-Way",
-      "label": "Hip-Hop Enterprise",
-      "genres": [
-        "Hip Hop"
-      ],
-      "styles": [
-        "Boom Bap"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Belgium",
-      "catno": "HHE139",
-      "cover": "https://i.discogs.com/60_lgb8m4NuRQOiYje5ya1xBrouPKOxppbgGrIung5g/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTcz/NjY0LTE3ODYyNzU3/NDEtODcyMy5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37973664-DJ-L-Way-All-In",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-37607889",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Ain't Nothing Like The Love / We'll Be Together",
-      "artist": "John Simmons (7) / Phillip Ballou",
-      "label": "Soul City",
-      "genres": [
-        "Funk / Soul"
-      ],
-      "styles": [
-        "Soul"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 7\", 45 RPM",
-      "country": "UK",
-      "catno": "SC2506",
-      "cover": "https://i.discogs.com/HaddecDBdBQHuKfPBlZ_5ZgcK8ca69HDgKI7R-e4ufA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA3/ODg5LTE3ODEyNzI5/OTItMzE1OS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37607889-John-Simmons-7-Phillip-Ballou-Aint-Nothing-Like-The-Love-Well-Be-Together",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-38658315",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Access All Areas",
-      "artist": "Karate Boogaloo",
-      "label": "Colemine Records",
-      "genres": [
-        "Funk / Soul"
-      ],
-      "styles": [
-        "Funk",
-        "Soul"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP, Album, Limited Edition",
-      "country": "US",
-      "catno": "CLMN-12077",
-      "cover": "https://i.discogs.com/1vwv2dzo8K-nwvYgT4L9ipiRuLIid_ipgz4n6QYRSFo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjU4/MzE1LTE3OTQ2NjY5/MzQtOTcxMi5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38658315-Karate-Boogaloo-Access-All-Areas",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-38093295",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "A Love Letter To You",
-      "artist": "Cate Merkin",
-      "label": "Not On Label (Cate Merkin Self-released)",
-      "genres": [
-        "Pop"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "US",
-      "catno": "none",
-      "cover": "https://i.discogs.com/Fok5qA-HF3caMSCzUOYGbyHtuAaMLFdaY02wzWVkACQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDkz/Mjk1LTE3ODY0MTU1/MDItMjQ3MS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38093295-Cate-Merkin-A-Love-Letter-To-You",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "gimbab-33784",
-      "source": "gimbab",
-      "region": "korea",
-      "title": "A City Of Sadness (비정성시 OST, 45rpm 2LP, Limited Clear Vinyl) *예약 상품 (2027년 1월 중순 이후 배송)",
-      "artist": "S.E.N.S.",
-      "label": "",
-      "genres": [],
-      "styles": [],
-      "year": "",
-      "format": "비정성시 OST, 45rpm 2LP, Limited Clear Vinyl",
-      "country": "KR",
-      "catno": "",
-      "cover": "https://cafe24img.poxo.com/gimbabrecords/web/product/big/202612/f71074fe611420e41e44798dd2d7eae8.png",
-      "price": "",
-      "buy_name": "김밥레코즈",
-      "buy_url": "https://gimbabrecords.com/product/detail.html?product_no=33784&cate_no=25",
-      "first_seen": "2026-12-08"
-    },
-    {
-      "id": "discogs-37867965",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "铳声",
-      "artist": "Turkey And Bremen*",
-      "label": "Not On Label",
-      "genres": [
-        "Pop"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "China",
-      "catno": "none",
-      "cover": "https://i.discogs.com/dawM-U8VqlVLpqGHNPcmmqav1X6GczcuCJUixxxFgfg/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODY3/OTY1LTE3ODM5MTE0/ODgtNjk1MC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37867965-Turkey-And-Bremen-%E9%93%B3%E5%A3%B0",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-37759179",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "永遠の愛",
-      "artist": "t e l e p a t h テレパシー能力者*",
-      "label": "Geometric Lullaby",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Vaporwave",
-        "Ambient",
-        "Experimental"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "US",
-      "catno": "GEOSP88",
-      "cover": "https://i.discogs.com/3wBPlvui0rk1-oQRxKSCv8_MwWd6RCzCo56Gpt3lyMU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzU5/MTc5LTE3ODI4Mjk4/NDItODg1My5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37759179-t-e-l-e-p-a-t-h-%E3%83%86%E3%83%AC%E3%83%91%E3%82%B7%E3%83%BC%E8%83%BD%E5%8A%9B%E8%80%85-%E6%B0%B8%E9%81%A0%E3%81%AE%E6%84%9B",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-38929288",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Älvgång",
-      "artist": "Civilistjävel!",
-      "label": "Six Of Swords",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Ambient",
-        "Dub"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "UK",
-      "catno": "SWORD05",
-      "cover": "https://i.discogs.com/S-g3-qcccZBUPCWK-q3B2t8xLPhQuby87m4SJXsiMpM/rs:fit/g:sm/q:90/h:565/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTI5/Mjg4LTE3OTQ1MDcz/NDUtNTE0My5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38929288-Civilistj%C3%A4vel-%C3%84lvg%C3%A5ng",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-38606115",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Zwischen Den Stühlen",
-      "artist": "Solid (46) & Looney Bright",
-      "label": "Urban Monx Records",
-      "genres": [
-        "Hip Hop"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Germany",
-      "catno": "none",
-      "cover": "https://i.discogs.com/w3AR9rdTN2OVfapu4SkoqYCm2Y5zIZwlSfk6Xh0qPKE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjA2/MTE1LTE3OTEwNDkz/MDItNzIzNy5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38606115-Solid-46-Looney-Bright-Zwischen-Den-St%C3%BChlen",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-35343895",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Zeitreise",
-      "artist": "Virus D",
-      "label": "Bärenmusik",
-      "genres": [
-        "Rock"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Germany",
-      "catno": "none",
-      "cover": "https://i.discogs.com/vLOpstakHErnKUcwfQ5hE3FA-uk14IkhkuZ3XxsT2wk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzQz/ODk1LTE3NjAxODIy/MjItOTg4Ny5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/35343895-Virus-D-Zeitreise",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-38501217",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "You Snake EP",
-      "artist": "Proove (2)",
-      "label": "Foundation Audio",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Dubstep"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 12\"",
-      "country": "UK",
-      "catno": "FAV024",
-      "cover": "https://i.discogs.com/xLajO4iTREN4skcMSsgyw6sfTsmyiT2qo2l38kys_WI/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTAx/MjE3LTE3OTAwODg3/NTMtMTgyMS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38501217-Proove-You-Snake-EP",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-36459399",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "You Know It's Right EP",
-      "artist": "Julius Rennert",
-      "label": "Inhale Exhale Records",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "House"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 12\"",
-      "country": "Germany",
-      "catno": "INEX020",
-      "cover": "https://st.discogs.com/6407fd882951c09567575eca9bcd60c35dc50773/images/spacer.gif",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/36459399-Julius-Rennert-You-Know-Its-Right-EP",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-38227500",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Yinz Skins",
-      "artist": "Last Protocol",
-      "label": "Not On Label",
-      "genres": [
-        "Rock"
-      ],
-      "styles": [
-        "Oi",
-        "Punk"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "US",
-      "catno": "none",
-      "cover": "https://i.discogs.com/OkPRGP30CU4JS0yorCRx-FZT0V7S182NxSthvkjuBe4/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjI3/NTAwLTE3OTA4ODU3/NzMtOTUxMS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38227500-Last-Protocol-Yinz-Skins",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-38467500",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Y'all Won",
-      "artist": "Veeze",
-      "label": "Warner Records",
-      "genres": [
-        "Hip Hop"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Unknown",
-      "catno": "093624817840",
-      "cover": "https://i.discogs.com/dPZ6P6yw3ZhDmYWuLd9hrvNj71hX7qTh6PHc-d1Bn9g/rs:fit/g:sm/q:90/h:619/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDY3/NTAwLTE3ODk3ODEx/OTItMzcwOS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38467500-Veeze-Yall-Won",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-38501010",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Woven Light",
-      "artist": "Immanu El",
-      "label": "Dunk!Records",
-      "genres": [
-        "Rock"
-      ],
-      "styles": [
-        "Post Rock"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Belgium",
-      "catno": "DNK26228 A1KA-092",
-      "cover": "https://i.discogs.com/pUGQMp_a0PBqYz42HegKpgaztE5PjlGLmc_CpyneAEE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTAx/MDEwLTE3OTA3NDI3/NDctMjE2NS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38501010-Immanu-El-Woven-Light",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-38390865",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Work It Bang It",
-      "artist": "Tyree Cooper",
-      "label": "The Groove Shop",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Ghetto House"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 12\"",
-      "country": "US",
-      "catno": "GSR008",
-      "cover": "https://i.discogs.com/yD7EFghaaOW7ydyvb-NM0Dnp-HEDuG-aH_3HOxrDhMs/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzkw/ODY1LTE3ODkwNDAx/ODItMzc0NS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38390865-Tyree-Cooper-Work-It-Bang-It",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-38158035",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "White Tiger",
-      "artist": "2hollis",
-      "label": "Interscope Records",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Experimental",
-        "Hip Hop",
-        "Witch House",
-        "Trap",
-        "Electroclash",
-        "Industrial",
-        "Cloud Rap"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "US",
-      "catno": "00199957306287",
-      "cover": "https://i.discogs.com/jX7xpBzQRyn-FdYvltktHSvJgZtW6lgJ5B_Zx_7VJUo/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTU4/MDM1LTE3ODY4Mjk2/MzgtOTY0My5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38158035-2hollis-White-Tiger",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-36938892",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "When There Is No Sun - Vol. 1",
-      "artist": "Various",
-      "label": "Omni Sound",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Ambient",
-        "Deep House",
-        "Tech House",
-        "Techno",
-        "IDM",
-        "Leftfield"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "US",
-      "catno": "OS 1006",
-      "cover": "https://i.discogs.com/Xl6r4bxXt3-WSaZg5cD6QNrNtpLL5kqvBlWs_lAjbMQ/rs:fit/g:sm/q:90/h:558/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTM4/ODkyLTE3NzUwMDYz/NDQtNjk5MS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/36938892-Various-When-There-Is-No-Sun-Vol-1",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-37814868",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Welcome To The Show",
-      "artist": "Henri (27)",
-      "label": "Power Of Internet",
-      "genres": [
-        "Hip Hop"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "US",
-      "catno": "POI001",
-      "cover": "https://st.discogs.com/44e957da2e6087262ef8bf6b33e42b1e089bd8e2/images/spacer.gif",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37814868-Henri-Welcome-To-The-Show",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-39169800",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "We Live From Day to Day",
-      "artist": "Safety Bear",
-      "label": "Safety Bear LLC",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Synth-pop"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "US",
-      "catno": "none",
-      "cover": "https://i.discogs.com/Q5qCxFABOCtkB6TscaT7Ev-UEHsCisUTtxbRykPUgcM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY5/ODAwLTE3OTU4MTc4/MDgtMjU2OC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/39169800-Safety-Bear-We-Live-From-Day-to-Day",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-36934017",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Warrior Dub",
-      "artist": "Alpha & Omega",
-      "label": "Partial Records",
-      "genres": [
-        "Reggae"
-      ],
-      "styles": [
-        "Dub",
-        "Roots Reggae"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 7\", Reissue",
-      "country": "UK",
-      "catno": "PRTL7101",
-      "cover": "https://i.discogs.com/qUluLKTdA7lcRXT277WYRWdJvx6hj1HYRt0cjvc4niw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTM0/MDE3LTE3NzUyMzgz/NjYtNzkzNC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/36934017-Alpha-Omega-Warrior-Dub",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-37837920",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Warehouse EP",
-      "artist": "Chewy Rubs",
-      "label": "Wax Digits",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "House",
-        "Minimal"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 12\"",
-      "country": "UK",
-      "catno": "WAXDIGIT006",
-      "cover": "https://i.discogs.com/swkAzNWP_DiqgzaCgQ5Wfeohp6-lwDGXuDgq-TksAFY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODM3/OTIwLTE3ODM3NTg4/MzgtNTA4NS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37837920-Chewy-Rubs-Warehouse-EP",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-38852292",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Want You In My Soul (Remixes)",
-      "artist": "Lovebirds Feat. Stee Downes",
-      "label": "Winding Road Records",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "House",
-        "Deep House"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 12\"",
-      "country": "UK",
-      "catno": "ROAD036",
-      "cover": "https://i.discogs.com/KaXcbktDNoRqhL0CzGNcd187vB6SOxOphrXX7onaa3A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODUy/MjkyLTE3OTM2MTk5/NzktNDQ4My5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38852292-Lovebirds-Feat-Stee-Downes-Want-You-In-My-Soul-Remixes",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-37836606",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "WDT-001",
-      "artist": "Who Did This?",
-      "label": "Who Did This?",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Deep House"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 7\"",
-      "country": "US",
-      "catno": "WDT-001",
-      "cover": "https://i.discogs.com/x1XAUZYkqDKSs6ggTYzzHI8ky9AfxtCVjVK3lm0ZvJs/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODM2/NjA2LTE3ODM1OTc3/NDAtMTk5MC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37836606-Who-Did-This-WDT-001",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-39038342",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Vol. II",
-      "artist": "Hipergéminis",
-      "label": "Subterfuge Records",
-      "genres": [
-        "Pop"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, 7\"",
-      "country": "Unknown",
-      "catno": "211365SUB",
-      "cover": "https://i.discogs.com/LL4_S_RjuM56vPOdDotTR00_gqQzH0Wi1ExLZPbI__c/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDM4/MzQyLTE3OTQ3MzM2/MjctNzA4NC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/39038342-Hiperg%C3%A9minis-Vol-II",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-37878162",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Veta 001",
-      "artist": "Various",
-      "label": "Veta Recordings",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Techno"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Spain",
-      "catno": "001",
-      "cover": "https://i.discogs.com/-cedssdoLwUEApO5nlZHy8XIszdCAe3YVtIPMDcLvaM/rs:fit/g:sm/q:90/h:750/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODc4/MTYyLTE3ODg0Mzg3/MTktNTg5NS5wbmc.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37878162-Various-Veta-001",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-37334151",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Vessel",
-      "artist": "Irreversible (2)",
-      "label": "Dipterid Records",
-      "genres": [
-        "Rock"
-      ],
-      "styles": [
-        "Post-Metal",
-        "Doom Metal",
-        "Sludge Metal"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "US",
-      "catno": "DR 023",
-      "cover": "https://i.discogs.com/b1vr8Gf03PlYcG2D8Mjq3C3RC3ooqa9yY0lka0gQjaw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzM0/MTUxLTE3Nzg3Mzk3/NjEtOTkwMC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37334151-Irreversible-Vessel",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-39021560",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Verve EP",
-      "artist": "Tonema",
-      "label": "BIFÜ",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "House"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 12\"",
-      "country": "Macedonia",
-      "catno": "BIFU02",
-      "cover": "https://st.discogs.com/fb652f3de4ded60f22b2a2a0cad569a245f5625d/images/spacer.gif",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/39021560-Tonema-Verve-EP",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-37155984",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Vato Loco",
-      "artist": "Younger Than Me (2)",
-      "label": "Neptune Discs",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Acid",
-        "Techno",
-        "Progressive House"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 12\"",
-      "country": "Unknown",
-      "catno": "ND032",
-      "cover": "https://i.discogs.com/jbBO82H6WnN95iCr4bWPCT_YNOd1Qh1fVy8bmdyYquA/rs:fit/g:sm/q:90/h:461/w:465/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTU1/OTg0LTE3NzY5Nzcx/NTUtOTEyMi5wbmc.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37155984-Younger-Than-Me-Vato-Loco",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-39028142",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Valonkajossa",
-      "artist": "Grunt",
-      "label": "Freak Animal Records",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Industrial",
-        "Noise",
-        "Power Electronics"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Finland",
-      "catno": "none",
-      "cover": "https://st.discogs.com/6407fd882951c09567575eca9bcd60c35dc50773/images/spacer.gif",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/39028142-Grunt-Valonkajossa",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-37240413",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "VII",
-      "artist": "Sister May",
-      "label": "Not On Label",
-      "genres": [
-        "Rock"
-      ],
-      "styles": [],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Belgium",
-      "catno": "none",
-      "cover": "https://i.discogs.com/aXVtxQp2qQLL_FiZFAVVBQ3-jrH4zWqLMee8FlGdPfs/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjQw/NDEzLTE3ODM3Njg1/NzAtNTQ4Mi5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37240413-Sister-May-VII",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-36966783",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Untitled",
-      "artist": "Genakagenlive, R-Type (6)",
-      "label": "GenakaGenlive prod",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Freetekno"
-      ],
-      "year": "2026",
-      "format": "Vinyl, 12\"",
-      "country": "Italy",
-      "catno": "GKV 07",
-      "cover": "https://i.discogs.com/GQIdnExgtkr4ul5ciSZa9pfISDd1fi93ZfRVtIHp83I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTY2/NzgzLTE3NzUyNDk3/OTEtNDQxMC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/36966783-Genakagenlive-R-Type-Untitled",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-37542027",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "United: The Punk Anthems Recorded Live 1978 & 1979",
-      "artist": "Sham 69",
-      "label": "Secret Records Limited",
-      "genres": [
-        "Rock"
-      ],
-      "styles": [
-        "Punk",
-        "Oi"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "UK",
-      "catno": "SECLP322",
-      "cover": "https://i.discogs.com/K1ayL6frBkBWIxXqyCjUxdDqdf4eAcz-POQOAiJrcnk/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTQy/MDI3LTE3ODA2NTY2/NzctNzkyMC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37542027-Sham-69-United-The-Punk-Anthems-Recorded-Live-1978-1979",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-38847129",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Uncharted I & II",
-      "artist": "吴卓玲",
-      "label": "Small Projects",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Ambient"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "China",
-      "catno": "SMLPR0005",
-      "cover": "https://i.discogs.com/P1E9qcYblzQaOUR7KRanWHnupCx_w_V65ipeii9uLvk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODQ3/MTI5LTE3OTMwNDcy/NDctODk4NC5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/38847129-%E5%90%B4%E5%8D%93%E7%8E%B2-Uncharted-I-II",
-      "first_seen": "2026-12-07"
-    },
-    {
-      "id": "discogs-37504014",
-      "source": "discogs",
-      "region": "overseas",
-      "title": "Uchuu",
-      "artist": "Oowets",
-      "label": "We Are Busy Bodies",
-      "genres": [
-        "Electronic"
-      ],
-      "styles": [
-        "Ambient",
-        "Downtempo"
-      ],
-      "year": "2026",
-      "format": "Vinyl, LP",
-      "country": "Canada",
-      "catno": "LPWABB224",
-      "cover": "https://i.discogs.com/pa5cM3Kb5oiHGTswq5aNDHc5sqTTIchd7dqvCVPxNx4/rs:fit/g:sm/q:90/h:619/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTA0/MDE0LTE3ODAzMjA4/OTgtMTMyOS5qcGVn.jpeg",
-      "buy_name": "Discogs",
-      "buy_url": "https://www.discogs.com/release/37504014-Oowets-Uchuu",
-      "first_seen": "2026-12-07"
     }
   ]
 }
